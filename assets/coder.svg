@@ -1,94 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Developer coding on a laptop, with a phone app beside it">
-  <style>
-    .line{transform-box:fill-box;transform-origin:left center;animation:type 4.8s ease-in-out infinite}
-    .l2{animation-delay:.4s}.l3{animation-delay:.8s}.l4{animation-delay:1.2s}.l5{animation-delay:1.6s}.l6{animation-delay:2s}.l7{animation-delay:2.4s}
-    @keyframes type{0%{transform:scaleX(0)}18%,80%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
-    .cursor{animation:blink 1s steps(1) infinite}
-    @keyframes blink{50%{opacity:0}}
-    .steam{animation:rise 3s ease-in-out infinite;opacity:0}
-    .s2{animation-delay:1s}.s3{animation-delay:2s}
-    @keyframes rise{0%{transform:translateY(6px);opacity:0}40%{opacity:.7}100%{transform:translateY(-22px);opacity:0}}
-    .float{animation:float 4s ease-in-out infinite}
-    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-    .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
-    @keyframes pulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.15);opacity:1}}
-    .orbit{transform-origin:400px 70px;animation:spin 10s linear infinite}
-    @keyframes spin{to{transform:rotate(360deg)}}
-    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-  </style>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1f4b"/><stop offset="1" stop-color="#13306e"/>
-    </linearGradient>
-    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0d1530"/><stop offset="1" stop-color="#101c3d"/>
-    </linearGradient>
-    <linearGradient id="ph" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1b2a55"/><stop offset="1" stop-color="#0a1535"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Animated code editor typing Islam's developer profile, building and deploying">
+<style>
+.flt{animation:flt 5s ease-in-out infinite}
+@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.flt2{animation:flt 6s ease-in-out infinite;animation-delay:-2s}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.pulse{animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:.8}}
+.bar{transform-box:fill-box;transform-origin:left;animation:bar 2.4s ease-in-out infinite}
+@keyframes bar{0%{transform:scaleX(.2)}50%{transform:scaleX(1)}100%{transform:scaleX(.2)}}
+.card{animation:card 4s ease-in-out infinite}
+@keyframes card{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}
+.orbit{transform-origin:418px 64px;animation:spin 14s linear infinite}
+.scan{animation:scan 4s linear infinite}
+@keyframes scan{from{transform:translateY(-20px)}to{transform:translateY(240px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@keyframes ty0{0%,2.86%{width:0;animation-timing-function:steps(15,end)}6.29%,93%{width:106px}96%,100%{width:0}}.ty0{animation:ty0 14s linear infinite}@keyframes ty1{0%,7.14%{width:0;animation-timing-function:steps(24,end)}12.63%,93%{width:166px}96%,100%{width:0}}.ty1{animation:ty1 14s linear infinite}@keyframes ty2{0%,13.49%{width:0;animation-timing-function:steps(31,end)}20.57%,93%{width:212px}96%,100%{width:0}}.ty2{animation:ty2 14s linear infinite}@keyframes ty3{0%,21.43%{width:0;animation-timing-function:steps(22,end)}26.46%,93%{width:152px}96%,100%{width:0}}.ty3{animation:ty3 14s linear infinite}@keyframes ty4{0%,27.31%{width:0;animation-timing-function:steps(19,end)}31.66%,93%{width:132px}96%,100%{width:0}}.ty4{animation:ty4 14s linear infinite}@keyframes ty5{0%,32.51%{width:0;animation-timing-function:steps(18,end)}36.63%,93%{width:126px}96%,100%{width:0}}.ty5{animation:ty5 14s linear infinite}@keyframes ty6{0%,37.49%{width:0;animation-timing-function:steps(2,end)}39.99%,93%{width:19px}96%,100%{width:0}}.ty6{animation:ty6 14s linear infinite}@keyframes ty7{0%,40.84%{width:0;animation-timing-function:steps(21,end)}45.64%,93%{width:146px}96%,100%{width:0}}.ty7{animation:ty7 14s linear infinite}@keyframes cr0{0%,2.86%{opacity:0}2.93%,7.14%{opacity:1}7.21%,100%{opacity:0}}.cr0{animation:cr0 14s linear infinite}@keyframes cm0{0%,2.86%{transform:translateX(0)}6.29%,100%{transform:translateX(102px)}}.cm0{animation:cm0 14s steps(15,end) infinite}@keyframes cr1{0%,7.14%{opacity:0}7.21%,13.49%{opacity:1}13.56%,100%{opacity:0}}.cr1{animation:cr1 14s linear infinite}@keyframes cm1{0%,7.14%{transform:translateX(0)}12.63%,100%{transform:translateX(162px)}}.cm1{animation:cm1 14s steps(24,end) infinite}@keyframes cr2{0%,13.49%{opacity:0}13.56%,21.43%{opacity:1}21.50%,100%{opacity:0}}.cr2{animation:cr2 14s linear infinite}@keyframes cm2{0%,13.49%{transform:translateX(0)}20.57%,100%{transform:translateX(208px)}}.cm2{animation:cm2 14s steps(31,end) infinite}@keyframes cr3{0%,21.43%{opacity:0}21.50%,27.31%{opacity:1}27.39%,100%{opacity:0}}.cr3{animation:cr3 14s linear infinite}@keyframes cm3{0%,21.43%{transform:translateX(0)}26.46%,100%{transform:translateX(148px)}}.cm3{animation:cm3 14s steps(22,end) infinite}@keyframes cr4{0%,27.31%{opacity:0}27.39%,32.51%{opacity:1}32.59%,100%{opacity:0}}.cr4{animation:cr4 14s linear infinite}@keyframes cm4{0%,27.31%{transform:translateX(0)}31.66%,100%{transform:translateX(128px)}}.cm4{animation:cm4 14s steps(19,end) infinite}@keyframes cr5{0%,32.51%{opacity:0}32.59%,37.49%{opacity:1}37.56%,100%{opacity:0}}.cr5{animation:cr5 14s linear infinite}@keyframes cm5{0%,32.51%{transform:translateX(0)}36.63%,100%{transform:translateX(122px)}}.cm5{animation:cm5 14s steps(18,end) infinite}@keyframes cr6{0%,37.49%{opacity:0}37.56%,40.84%{opacity:1}40.91%,100%{opacity:0}}.cr6{animation:cr6 14s linear infinite}@keyframes cm6{0%,37.49%{transform:translateX(0)}39.99%,100%{transform:translateX(15px)}}.cm6{animation:cm6 14s steps(2,end) infinite}@keyframes cr7{0%,40.84%{opacity:0}40.91%,93.00%{opacity:1}93.07%,100%{opacity:0}}.cr7{animation:cr7 14s linear infinite}@keyframes cm7{0%,40.84%{transform:translateX(0)}45.64%,100%{transform:translateX(142px)}}.cm7{animation:cm7 14s steps(21,end) infinite}@keyframes tl0{0%,48.64%{opacity:0;transform:translateY(4px)}50.43%,93%{opacity:1;transform:translateY(0)}96%,100%{opacity:0}}.tl0{animation:tl0 14s ease-out infinite}@keyframes tl1{0%,53.64%{opacity:0;transform:translateY(4px)}55.43%,93%{opacity:1;transform:translateY(0)}96%,100%{opacity:0}}.tl1{animation:tl1 14s ease-out infinite}@keyframes tl2{0%,56.86%{opacity:0;transform:translateY(4px)}58.64%,93%{opacity:1;transform:translateY(0)}96%,100%{opacity:0}}.tl2{animation:tl2 14s ease-out infinite}@keyframes tl3{0%,60.07%{opacity:0;transform:translateY(4px)}61.86%,93%{opacity:1;transform:translateY(0)}96%,100%{opacity:0}}.tl3{animation:tl3 14s ease-out infinite}@keyframes toast{0%,63.29%{opacity:0;transform:translateY(-14px)}65.79%,93%{opacity:1;transform:translateY(0)}96%,100%{opacity:0}}.toast{animation:toast 14s cubic-bezier(.2,1.4,.4,1) infinite}@keyframes burst{0%,63.29%{opacity:0;transform:scale(.2)}66.14%{opacity:1;transform:scale(1)}73.29%,100%{opacity:0;transform:scale(1.6)}}.burst{transform-box:fill-box;transform-origin:center;animation:burst 14s ease-out infinite}</style>
+<defs>
+<linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f4b"/><stop offset="1" stop-color="#140a2e"/></linearGradient>
+<linearGradient id="ed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101935"/><stop offset="1" stop-color="#0a1128"/></linearGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e0115f"/><stop offset="1" stop-color="#ff7aa8"/></linearGradient>
+<linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#82aaff" stop-opacity="0"/><stop offset=".5" stop-color="#82aaff" stop-opacity=".08"/><stop offset="1" stop-color="#82aaff" stop-opacity="0"/></linearGradient>
+<radialGradient id="glw"><stop offset="0" stop-color="#e0115f" stop-opacity=".55"/><stop offset="1" stop-color="#e0115f" stop-opacity="0"/></radialGradient>
+<radialGradient id="glb"><stop offset="0" stop-color="#3b6cff" stop-opacity=".45"/><stop offset="1" stop-color="#3b6cff" stop-opacity="0"/></radialGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000" flood-opacity=".55"/></filter>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity=".07"/></pattern>
 
-  <rect width="480" height="360" rx="24" fill="url(#bg)"/>
-  <!-- dotted backdrop -->
-  <g fill="#ffffff" opacity=".06">
-    <circle cx="40" cy="40" r="2"/><circle cx="70" cy="40" r="2"/><circle cx="100" cy="40" r="2"/>
-    <circle cx="40" cy="70" r="2"/><circle cx="70" cy="70" r="2"/><circle cx="100" cy="70" r="2"/>
-    <circle cx="40" cy="100" r="2"/><circle cx="70" cy="100" r="2"/><circle cx="100" cy="100" r="2"/>
-  </g>
-
-  <!-- React atom -->
-  <g class="pulse">
-    <circle cx="400" cy="70" r="7" fill="#61dafb"/>
-  </g>
-  <g class="orbit" fill="none" stroke="#61dafb" stroke-width="2.5" opacity=".85">
-    <ellipse cx="400" cy="70" rx="34" ry="13"/>
-    <ellipse cx="400" cy="70" rx="34" ry="13" transform="rotate(60 400 70)"/>
-    <ellipse cx="400" cy="70" rx="34" ry="13" transform="rotate(120 400 70)"/>
-  </g>
-
-  <!-- desk -->
-  <rect x="30" y="300" width="420" height="12" rx="6" fill="#2a3b6b"/>
-  <ellipse cx="240" cy="330" rx="190" ry="8" fill="#000" opacity=".25"/>
-
-  <!-- laptop -->
-  <rect x="88" y="128" width="236" height="160" rx="12" fill="#c9d1e6"/>
-  <rect x="98" y="138" width="216" height="140" rx="6" fill="url(#scr)"/>
-  <circle cx="110" cy="150" r="3.5" fill="#e0115f"/><circle cx="121" cy="150" r="3.5" fill="#f5b400"/><circle cx="132" cy="150" r="3.5" fill="#2bb673"/>
-  <g>
-    <rect class="line"    x="112" y="166" width="70"  height="7" rx="3.5" fill="#ff7aa8"/>
-    <rect class="line l2" x="124" y="182" width="120" height="7" rx="3.5" fill="#61dafb"/>
-    <rect class="line l3" x="124" y="198" width="90"  height="7" rx="3.5" fill="#c3cfee"/>
-    <rect class="line l4" x="136" y="214" width="130" height="7" rx="3.5" fill="#f5b400"/>
-    <rect class="line l5" x="136" y="230" width="80"  height="7" rx="3.5" fill="#c3cfee"/>
-    <rect class="line l6" x="124" y="246" width="60"  height="7" rx="3.5" fill="#61dafb"/>
-    <rect class="line l7" x="112" y="262" width="40"  height="7" rx="3.5" fill="#ff7aa8"/>
-    <rect class="cursor"  x="158" y="261" width="3"   height="10" fill="#ffffff"/>
-  </g>
-  <path d="M70 288 h272 l-12 12 h-248 z" fill="#aeb8d2"/>
-
-  <!-- coffee -->
-  <g>
-    <path class="steam"    d="M362 262 q-6 -8 0 -16 q6 -8 0 -16" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
-    <path class="steam s2" d="M374 262 q-6 -8 0 -16 q6 -8 0 -16" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
-    <path class="steam s3" d="M386 262 q-6 -8 0 -16 q6 -8 0 -16" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
-    <rect x="352" y="266" width="44" height="34" rx="8" fill="#e0115f"/>
-    <path d="M396 274 h8 a8 8 0 0 1 0 16 h-8" fill="none" stroke="#e0115f" stroke-width="5"/>
-  </g>
-
-  <!-- phone -->
-  <g class="float">
-    <rect x="356" y="128" width="78" height="128" rx="16" fill="url(#ph)" stroke="#3b4d82" stroke-width="2"/>
-    <rect x="362" y="136" width="66" height="112" rx="10" fill="#ffffff"/>
-    <rect x="362" y="136" width="66" height="26" rx="10" fill="#e0115f"/>
-    <rect x="370" y="146" width="34" height="6" rx="3" fill="#ffffff"/>
-    <rect x="370" y="170" width="50" height="22" rx="5" fill="#ffd3e3"/>
-    <rect x="370" y="198" width="50" height="22" rx="5" fill="#cfe0ff"/>
-    <rect x="370" y="226" width="50" height="14" rx="7" fill="#0b1f4b"/>
-  </g>
-
-  <!-- RTL badge -->
-  <g>
-    <rect x="30" y="236" width="48" height="26" rx="13" fill="#e0115f"/>
-    <text x="54" y="254" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">عربي</text>
-  </g>
+<clipPath id="c0"><rect class="ty0" x="50" y="62" width="0" height="16"/></clipPath>
+<clipPath id="c1"><rect class="ty1" x="50" y="80" width="0" height="16"/></clipPath>
+<clipPath id="c2"><rect class="ty2" x="50" y="98" width="0" height="16"/></clipPath>
+<clipPath id="c3"><rect class="ty3" x="50" y="116" width="0" height="16"/></clipPath>
+<clipPath id="c4"><rect class="ty4" x="50" y="134" width="0" height="16"/></clipPath>
+<clipPath id="c5"><rect class="ty5" x="50" y="152" width="0" height="16"/></clipPath>
+<clipPath id="c6"><rect class="ty6" x="50" y="170" width="0" height="16"/></clipPath>
+<clipPath id="c7"><rect class="ty7" x="50" y="188" width="0" height="16"/></clipPath>
+<clipPath id="edc"><rect x="18" y="22" width="300" height="214" rx="12"/></clipPath>
+</defs>
+<rect width="480" height="360" rx="22" fill="url(#bgd)"/>
+<rect width="480" height="360" rx="22" fill="url(#dots)"/>
+<circle class="pulse" cx="420" cy="70" r="120" fill="url(#glw)"/>
+<circle class="pulse" cx="70" cy="300" r="130" fill="url(#glb)" style="animation-delay:-1.5s"/>
+<g class="flt2" filter="url(#sh)">
+<rect x="18" y="22" width="300" height="214" rx="12" fill="url(#ed)" stroke="#24345f"/>
+<rect x="18" y="22" width="300" height="28" rx="12" fill="#16224a"/><rect x="18" y="38" width="300" height="12" fill="#16224a"/>
+<circle cx="34" cy="36" r="4.5" fill="#ff5f57"/>
+<circle cx="48" cy="36" r="4.5" fill="#febc2e"/>
+<circle cx="62" cy="36" r="4.5" fill="#28c840"/>
+<rect x="84" y="27" width="82" height="23" rx="6" fill="#0a1128"/>
+<text x="94" y="43" font-family="Consolas,'Fira Code',monospace" font-size="10.5" fill="#82aaff">⚛ <tspan fill="#e8ecf6">islam.tsx</tspan></text>
+<text x="306" y="41" text-anchor="end" font-family="Consolas,monospace" font-size="9" fill="#5a6a98">TypeScript</text>
+<text x="40" y="74" text-anchor="end" font-family="Consolas,'Fira Code',monospace" font-size="10" fill="#3d4d7a">1</text>
+<text x="40" y="92" text-anchor="end" font-family="Consolas,'Fira Code',monospace" font-size="10" fill="#3d4d7a">2</text>
+<text x="40" y="110" text-anchor="end" font-family="Consolas,'Fira Code',monospace" font-size="10" fill="#3d4d7a">3</text>
+<text x="40" y="128" text-anchor="end" font-family="Consolas,'Fira Code',monospace" font-size="10" fill="#3d4d7a">4</text>
+<text x="40" y="146" text-anchor="end" font-family="Consolas,'Fira Code',monospace" font-size="10" fill="#3d4d7a">5</text>
+<text x="40" y="164" text-anchor="end" font-family="Consolas,'Fira Code',monospace" font-size="10" fill="#3d4d7a">6</text>
+<text x="40" y="182" text-anchor="end" font-family="Consolas,'Fira Code',monospace" font-size="10" fill="#3d4d7a">7</text>
+<text x="40" y="200" text-anchor="end" font-family="Consolas,'Fira Code',monospace" font-size="10" fill="#3d4d7a">8</text>
+<text clip-path="url(#c0)" x="52" y="74" font-family="Consolas,'Fira Code','Courier New',monospace" font-size="11" xml:space="preserve"><tspan fill="#c792ea">const </tspan><tspan fill="#82aaff">islam</tspan><tspan fill="#e8ecf6"> = {</tspan></text>
+<g class="cr0"><g class="cm0"><rect class="blink" x="52" y="64" width="2" height="13" fill="#ff7aa8"/></g></g>
+<text clip-path="url(#c1)" x="52" y="92" font-family="Consolas,'Fira Code','Courier New',monospace" font-size="11" xml:space="preserve"><tspan fill="#ff7aa8">  role</tspan><tspan fill="#e8ecf6">: </tspan><tspan fill="#c3e88d">"Front-End Dev"</tspan><tspan fill="#e8ecf6">,</tspan></text>
+<g class="cr1"><g class="cm1"><rect class="blink" x="52" y="82" width="2" height="13" fill="#ff7aa8"/></g></g>
+<text clip-path="url(#c2)" x="52" y="110" font-family="Consolas,'Fira Code','Courier New',monospace" font-size="11" xml:space="preserve"><tspan fill="#ff7aa8">  stack</tspan><tspan fill="#e8ecf6">: [</tspan><tspan fill="#c3e88d">"React"</tspan><tspan fill="#e8ecf6">, </tspan><tspan fill="#c3e88d">"RN"</tspan><tspan fill="#e8ecf6">, </tspan><tspan fill="#c3e88d">"TS"</tspan><tspan fill="#e8ecf6">],</tspan></text>
+<g class="cr2"><g class="cm2"><rect class="blink" x="52" y="100" width="2" height="13" fill="#ff7aa8"/></g></g>
+<text clip-path="url(#c3)" x="52" y="128" font-family="Consolas,'Fira Code','Courier New',monospace" font-size="11" xml:space="preserve"><tspan fill="#ff7aa8">  based</tspan><tspan fill="#e8ecf6">: </tspan><tspan fill="#c3e88d">"Nablus, PS"</tspan><tspan fill="#e8ecf6">,</tspan></text>
+<g class="cr3"><g class="cm3"><rect class="blink" x="52" y="118" width="2" height="13" fill="#ff7aa8"/></g></g>
+<text clip-path="url(#c4)" x="52" y="146" font-family="Consolas,'Fira Code','Courier New',monospace" font-size="11" xml:space="preserve"><tspan fill="#ff7aa8">  coffee</tspan><tspan fill="#e8ecf6">: </tspan><tspan fill="#f78c6c">Infinity</tspan><tspan fill="#e8ecf6">,</tspan></text>
+<g class="cr4"><g class="cm4"><rect class="blink" x="52" y="136" width="2" height="13" fill="#ff7aa8"/></g></g>
+<text clip-path="url(#c5)" x="52" y="164" font-family="Consolas,'Fira Code','Courier New',monospace" font-size="11" xml:space="preserve"><tspan fill="#ff7aa8">  shipsFast</tspan><tspan fill="#e8ecf6">: </tspan><tspan fill="#f78c6c">true</tspan><tspan fill="#e8ecf6">,</tspan></text>
+<g class="cr5"><g class="cm5"><rect class="blink" x="52" y="154" width="2" height="13" fill="#ff7aa8"/></g></g>
+<text clip-path="url(#c6)" x="52" y="182" font-family="Consolas,'Fira Code','Courier New',monospace" font-size="11" xml:space="preserve"><tspan fill="#e8ecf6">};</tspan></text>
+<g class="cr6"><g class="cm6"><rect class="blink" x="52" y="172" width="2" height="13" fill="#ff7aa8"/></g></g>
+<text clip-path="url(#c7)" x="52" y="200" font-family="Consolas,'Fira Code','Courier New',monospace" font-size="11" xml:space="preserve"><tspan fill="#c792ea">export default </tspan><tspan fill="#82aaff">islam</tspan><tspan fill="#e8ecf6">;</tspan></text>
+<g class="cr7"><g class="cm7"><rect class="blink" x="52" y="190" width="2" height="13" fill="#ff7aa8"/></g></g>
+<g clip-path="url(#edc)"><rect class="scan" x="18" y="22" width="300" height="40" fill="url(#scanG)"/></g>
+<rect x="18" y="218" width="300" height="18" fill="#e0115f" opacity=".9"/><rect x="18" y="218" width="300" height="6" fill="#e0115f" opacity=".9"/>
+<path d="M18 218 h300 v6 a12 12 0 0 1 -12 12 h-276 a12 12 0 0 1 -12 -12 z" fill="#e0115f"/>
+<text x="28" y="230" font-family="Consolas,monospace" font-size="9" fill="#fff">⎇ main   ✓ ready</text>
+<text x="308" y="230" text-anchor="end" font-family="Consolas,monospace" font-size="9" fill="#fff">UTF-8 · TSX</text>
+</g>
+<g class="flt" filter="url(#sh)">
+<rect x="352" y="26" width="108" height="190" rx="18" fill="#0a1128" stroke="#2c3d70" stroke-width="2"/>
+<rect x="358" y="32" width="96" height="178" rx="13" fill="#f6f7fb"/>
+<rect x="392" y="36" width="28" height="6" rx="3" fill="#0a1128"/>
+<rect x="358" y="48" width="96" height="34" fill="url(#hot)"/>
+<text x="366" y="69" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">Velop Store</text>
+<circle cx="440" cy="65" r="7" fill="#fff" fill-opacity=".9"/>
+<g class="card" style="animation-delay:-0.0s"><rect x="366" y="90" width="80" height="28" rx="7" fill="#fff" stroke="#e6e8f2"/><rect x="372" y="96" width="16" height="16" rx="4" fill="#ffd3e3"/><rect x="394" y="98" width="38" height="4" rx="2" fill="#2a3557"/><rect class="bar" x="394" y="106" width="30" height="4" rx="2" fill="#e0115f" style="animation-delay:-0.0s"/></g>
+<g class="card" style="animation-delay:-0.6s"><rect x="366" y="124" width="80" height="28" rx="7" fill="#fff" stroke="#e6e8f2"/><rect x="372" y="130" width="16" height="16" rx="4" fill="#cfe0ff"/><rect x="394" y="132" width="38" height="4" rx="2" fill="#2a3557"/><rect class="bar" x="394" y="140" width="30" height="4" rx="2" fill="#e0115f" style="animation-delay:-0.8s"/></g>
+<g class="card" style="animation-delay:-1.2s"><rect x="366" y="158" width="80" height="28" rx="7" fill="#fff" stroke="#e6e8f2"/><rect x="372" y="164" width="16" height="16" rx="4" fill="#d6f5e3"/><rect x="394" y="166" width="38" height="4" rx="2" fill="#2a3557"/><rect class="bar" x="394" y="174" width="30" height="4" rx="2" fill="#e0115f" style="animation-delay:-1.6s"/></g>
+<rect x="382" y="200" width="48" height="4" rx="2" fill="#c9cede"/>
+<g class="toast"><rect x="362" y="50" width="88" height="26" rx="8" fill="#0a1128"/><circle cx="376" cy="63" r="7" fill="#28c840"/><path d="M372.5 63 l2.5 2.5 l4.5 -5" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/><text x="388" y="66.5" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" fill="#fff">Deployed 🚀</text></g>
+</g>
+<circle class="burst" cx="468.0" cy="62.0" r="2.6" fill="#ff7aa8"/>
+<circle class="burst" cx="456.2" cy="85.5" r="2.6" fill="#82aaff"/>
+<circle class="burst" cx="425.2" cy="100.0" r="2.6" fill="#5af78e"/>
+<circle class="burst" cx="386.8" cy="100.0" r="2.6" fill="#febc2e"/>
+<circle class="burst" cx="355.8" cy="85.5" r="2.6" fill="#ff7aa8"/>
+<circle class="burst" cx="344.0" cy="62.0" r="2.6" fill="#82aaff"/>
+<circle class="burst" cx="355.8" cy="38.5" r="2.6" fill="#5af78e"/>
+<circle class="burst" cx="386.8" cy="24.0" r="2.6" fill="#febc2e"/>
+<circle class="burst" cx="425.2" cy="24.0" r="2.6" fill="#ff7aa8"/>
+<circle class="burst" cx="456.2" cy="38.5" r="2.6" fill="#82aaff"/>
+<g filter="url(#sh)">
+<rect x="196" y="214" width="266" height="120" rx="12" fill="#05070f" fill-opacity=".96" stroke="#2c3d70"/>
+<circle cx="210" cy="227" r="3.8" fill="#ff5f57"/>
+<circle cx="222" cy="227" r="3.8" fill="#febc2e"/>
+<circle cx="234" cy="227" r="3.8" fill="#28c840"/>
+<text x="450" y="231" text-anchor="end" font-family="Consolas,monospace" font-size="9" fill="#5a6a98">zsh — ~/islam</text>
+<text class="tl0" x="210" y="256" font-family="Consolas,'Fira Code',monospace" font-size="10.5" fill="#e8ecf6">$ npm run build</text>
+<text class="tl1" x="210" y="275" font-family="Consolas,'Fira Code',monospace" font-size="10.5" fill="#5af78e">✓ compiled successfully in 1.2s</text>
+<text class="tl2" x="210" y="294" font-family="Consolas,'Fira Code',monospace" font-size="10.5" fill="#5af78e">✓ 0 type errors · 0 warnings</text>
+<text class="tl3" x="210" y="313" font-family="Consolas,'Fira Code',monospace" font-size="10.5" fill="#ff7aa8">➜ deployed → islamhalboni.github.io</text>
+</g>
+<g class="flt" style="animation-delay:-0.0s"><rect x="24" y="318" width="30" height="24" rx="12" fill="#3178c6" fill-opacity=".18" stroke="#3178c6"/><text x="39" y="334" text-anchor="middle" font-family="Consolas,monospace" font-size="11" font-weight="700" fill="#3178c6">TS</text></g>
+<g class="flt" style="animation-delay:-1.7s"><rect x="74" y="318" width="38" height="24" rx="12" fill="#e0115f" fill-opacity=".18" stroke="#e0115f"/><text x="93" y="334" text-anchor="middle" font-family="Consolas,monospace" font-size="11" font-weight="700" fill="#e0115f">&lt;/&gt;</text></g>
+<g class="flt" style="animation-delay:-3.4s"><rect x="134" y="318" width="30" height="24" rx="12" fill="#61dafb" fill-opacity=".18" stroke="#61dafb"/><text x="149" y="334" text-anchor="middle" font-family="Consolas,monospace" font-size="11" font-weight="700" fill="#61dafb">RN</text></g>
+<g transform="translate(46 278)"><g class="spin"><ellipse cx="0" cy="0" rx="20" ry="7.5" fill="none" stroke="#61dafb" stroke-width="1.6"/><ellipse cx="0" cy="0" rx="20" ry="7.5" fill="none" stroke="#61dafb" stroke-width="1.6" transform="rotate(60)"/><ellipse cx="0" cy="0" rx="20" ry="7.5" fill="none" stroke="#61dafb" stroke-width="1.6" transform="rotate(120)"/></g><circle r="3.6" fill="#61dafb"/></g>
+<text x="76" y="276" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#e8ecf6">React · RN</text>
+<text x="76" y="292" font-family="Consolas,monospace" font-size="9.5" fill="#7f8bb3">// build → ship</text>
 </svg>
