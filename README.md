@@ -1,16 +1,17 @@
-## Hi there 👋
-
-<!--
-**islamhalboni/islamhalboni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Header wave --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0b1f4b,55:13306e,100:e0115f&text=Islam%20Halaboni&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Front-End%20Developer%20%C2%B7%20Web%20%26%20Mobile&descSize=18&descAlignY=58&animation=fadeIn" alt="Islam Halaboni" /> </p> <!-- Typing line --> <p align="center"> <a href="https://islamhalboni.github.io/"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=E0115F&center=true&vCenter=true&width=600&lines=React+%C2%B7+React+Native+%C2%B7+TypeScript;I+build+web+%26+mobile+apps+that+ship;Arabic+%2F+English+RTL+interfaces;Open+to+remote+front-end+roles+%F0%9F%8C%8D" alt="Typing intro" /> </a> </p> <!-- Quick links --> <p align="center"> <a href="https://islamhalboni.github.io/"><img src="https://img.shields.io/badge/Portfolio-e0115f?style=for-the-badge&logo=googlechrome&logoColor=white" /></a> <a href="https://www.linkedin.com/in/islam-halboni-a241a0453/"><img src="https://img.shields.io/badge/LinkedIn-0b1f4b?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:islamhalboni.fw@gmail.com"><img src="https://img.shields.io/badge/Email-13306e?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://islamhalboni.github.io/Islam_Halaboni_CV.pdf"><img src="https://img.shields.io/badge/Resume-1f2a44?style=for-the-badge&logo=readthedocs&logoColor=white" /></a> <img src="https://komarev.com/ghpvc/?username=islamhalboni&style=for-the-badge&color=e0115f&label=Profile+views" /> </p>
+👋 About me
+ts
+const islam = {
+  role: "Front-End Developer · Web & Mobile",
+  currently: "Building React & React Native apps @ Velop",
+  education: "B.Sc. Computer Science · An-Najah National University",
+  location: "Nablus, Palestine 🇵🇸 (UTC+2)",
+  focus: ["reusable components", "responsive & accessible UI", "RTL interfaces", "REST APIs"],
+  openTo: "Remote front-end / React Native roles",
+};
+🛠️ Tech stack
+<p align="center"> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=js,ts,react,angular,html,css,bootstrap,tailwind&theme=dark&perline=8" alt="Front-end" /> </a> <br/><br/> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=nodejs,java,spring,laravel,mysql,mongodb,firebase,aws&theme=dark&perline=8" alt="Back-end & cloud" /> </a> <br/><br/> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" alt="Tools" /> </a> </p>
+🚀 Things I've shipped
+<table> <tr> <td width="50%" valign="top"> <h4>🛒 Velop Store</h4> E-commerce platform on web and mobile: catalogue, cart and ordering flows.<br/><br/> <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb" /> <img src="https://img.shields.io/badge/React_Native-20232a?style=flat-square&logo=react&logoColor=61dafb" /> <img src="https://img.shields.io/badge/REST_APIs-0b1f4b?style=flat-square" /> </td> <td width="50%" valign="top"> <h4>🧾 Velop POS</h4> Point of sale: fast checkout, barcode scanning, inventory, invoices and sales reports.<br/><br/> <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb" /> <img src="https://img.shields.io/badge/REST_APIs-0b1f4b?style=flat-square" /> </td> </tr> <tr> <td width="50%" valign="top"> <h4>🛋️ Dar Al-Athath</h4> Furniture store platform with a consistent experience across web and mobile.<br/><br/> <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb" /> <img src="https://img.shields.io/badge/React_Native-20232a?style=flat-square&logo=react&logoColor=61dafb" /> </td> <td width="50%" valign="top"> <h4>🍳 Food Academy</h4> Online culinary academy with cooking courses, fully responsive.<br/><br/> <img src="https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572b6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=f7df1e" /> </td> </tr> </table>
+📊 GitHub stats
+<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=islamhalboni&show_icons=true&hide_border=true&bg_color=0b1f4b&title_color=e0115f&icon_color=ff7aa8&text_color=e8ecf6&rank_icon=github" alt="Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=islamhalboni&layout=compact&hide_border=true&bg_color=0b1f4b&title_color=e0115f&text_color=e8ecf6" alt="Top languages" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=islamhalboni&hide_border=true&background=0b1f4b&ring=e0115f&fire=ff7aa8&currStreakLabel=e0115f&sideLabels=e8ecf6&currStreakNum=ffffff&sideNums=ffffff&dates=a7b1c8" alt="Streak" /> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=islamhalboni&bg_color=0b1f4b&color=e8ecf6&line=e0115f&point=ffffff&area=true&area_color=e0115f&hide_border=true" alt="Activity graph" /> </p> <!-- Contribution snake (needs .github/workflows/snake.yml) --> <p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/islamhalboni/islamhalboni/output/github-snake-dark.svg" /> <img src="https://raw.githubusercontent.com/islamhalboni/islamhalboni/output/github-snake.svg" alt="Contribution snake" /> </picture> </p> <!-- Footer wave --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:e0115f,45:13306e,100:0b1f4b" /> </p>
